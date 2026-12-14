@@ -1,6 +1,16 @@
 {
   "owner": "DeLaGuardo",
   "repo": "setup-clojure",
-  "version": "",
-  "url": "https://github.com/DeLaGuardo/setup-clojure"
+  "version": "13.8.0",
+  "commit_sha": "904f30e4c15ed93873427f018aac3de830a2f04a",
+  "url": "https://github.com/DeLaGuardo/setup-clojure",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/DeLaGuardo/setup-clojure/13.8.0/sha256-dbe0585af0d01af27f9987e73f9e97830dc8c7a525ae581f3ceca19c1960c6cd.tar.gz",
+    "sha256": "dbe0585af0d01af27f9987e73f9e97830dc8c7a525ae581f3ceca19c1960c6cd",
+    "size_bytes": 1691533
+  }
 }
